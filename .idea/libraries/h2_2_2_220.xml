@@ -1,0 +1,27 @@
+<component name="libraryTable">
+  <library name="h2-2.2.220">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/h2-2.2.224.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jackson-annotations-2.15.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jackson-core-2.15.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jackson-databind-2.15.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jakarta.servlet-api-5.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jbcrypt-0.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-annotations-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-http-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-io-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-security-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-server-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-servlet-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-util-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/CantinaApi/lib/jetty-webapp-11.0.20.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/h2-2.2.224.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jackson-annotations-2.15.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jackson-core-2.15.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jackson-databind-2.15.2 (1).jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/javalin-6.7.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

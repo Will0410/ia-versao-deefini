@@ -1,0 +1,37 @@
+@echo off
+setlocal
+
+:: Pasta dos JARs
+set LIB_DIR=%CD%\lib
+if not exist "%LIB_DIR%" mkdir "%LIB_DIR%"
+
+echo Baixando dependencias...
+
+:: Javalin 4.6.9
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/io/javalin/javalin/4.6.9/javalin-4.6.9.jar' -OutFile '%LIB_DIR%\javalin-4.6.9.jar'"
+
+:: Jackson Databind
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar' -OutFile '%LIB_DIR%\jackson-databind-2.15.2.jar'"
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar' -OutFile '%LIB_DIR%\jackson-core-2.15.2.jar'"
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar' -OutFile '%LIB_DIR%\jackson-annotations-2.15.2.jar'"
+
+:: H2 Database
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/com/h2database/h2/2.2.224/h2-2.2.224.jar' -OutFile '%LIB_DIR%\h2-2.2.224.jar'"
+
+:: jBCrypt
+powershell -Command "Invoke-WebRequest -Uri 'https://repo1.maven.org/maven2/org/mindrot/jbcrypt/0.4/jbcrypt-0.4.jar' -OutFile '%LIB_DIR%\jbcrypt-0.4.jar'"
+
+echo Compilando CantinaApi.java...
+javac -cp ".;%LIB_DIR%\*" CantinaApi.java
+
+if %errorlevel% neq 0 (
+    echo Erro na compilacao!
+    pause
+    exit /b
+)
+
+echo Rodando CantinaApi...
+java -cp ".;%LIB_DIR%\*" CantinaApi
+
+endlocal
+pause

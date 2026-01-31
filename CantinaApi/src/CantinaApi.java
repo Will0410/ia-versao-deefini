@@ -95,6 +95,7 @@ public class CantinaApi {
                     java.sql.Date v = rs.getDate("validade");
                     n.put("validade", v == null ? null : v.toString());
                     list.add(n);
+
                 }
                 ctx.json(list);
             } catch (SQLException ex) {

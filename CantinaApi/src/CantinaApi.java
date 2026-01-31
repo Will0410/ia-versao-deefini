@@ -78,7 +78,7 @@ public class CantinaApi {
             }
         });
 
-        
+
         // ================= PRODUTOS =================
         app.get("/products", ctx -> {
             List<ObjectNode> list = new ArrayList<>();
